@@ -1,0 +1,21 @@
+{
+  "name": "Shopee Weather Fashion",
+  "short_name": "Shopee",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0D0D0D",
+  "theme_color": "#EE4D2D",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "img/JaquetaJeans.webp",
+      "sizes": "192x192",
+      "type": "image/webp"
+    },
+    {
+      "src": "img/CasacoTrico.jpg",
+      "sizes": "512x512",
+      "type": "image/jpg"
+    }
+  ]
+}
